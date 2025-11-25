@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Contact | Rahul Irale</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <!-- Icons (Remixicon) -->
+  <link href="https://cdn.jsdelivr.net/npm/remixicon@4.3.0/fonts/remixicon.css" rel="stylesheet">
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Rahul<span>Irale</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html" class="active">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Floating Background -->
+  <div class="floating-bg">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- Contact Section -->
+  <section class="contact-page">
+    <h1 class="glow" data-aos="fade-up">Get in <span>Touch</span></h1>
+    <p class="contact-text" data-aos="fade-up" data-aos-delay="100">
+      Interested in collaborating or hiring me? Drop a message below — I’ll reply as soon as possible!
+    </p>
+
+    <!-- Contact Info -->
+    <div class="contact-info" data-aos="fade-up" data-aos-delay="200">
+      <div class="info-card">
+        <i class="ri-mail-line"></i>
+        <h3>Email</h3>
+        <p>rahulirale911@gmail.com</p>
+      </div>
+      <div class="info-card">
+        <i class="ri-phone-line"></i>
+        <h3>Phone</h3>
+        <p>+91 8830409465</p>
+      </div>
+      <div class="info-card">
+        <i class="ri-map-pin-line"></i>
+        <h3>Location</h3>
+        <p>Sangli, Maharashtra, India</p>
+      </div>
+    </div>
+
+    <!-- Contact Form -->
+    <form class="contact-form" id="contactForm" data-aos="fade-up" data-aos-delay="300">
+      <input type="text" placeholder="Your Name" required>
+      <input type="email" placeholder="Your Email" required>
+      <textarea placeholder="Your Message" rows="5" required></textarea>
+      <button type="submit" class="btn">Send Message</button>
+    </form>
+
+    <div id="form-message"></div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Rahul Irale. All Rights Reserved.</p>
+  </footer>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({ duration: 800, once: true });
+  </script>
+
+  <!-- Floating Animation Script -->
+  <script>
+    document.querySelectorAll('.floating-bg span').forEach((span, index) => {
+      span.style.animationDelay = `${index * 0.8}s`;
+    });
+
+    // Form Submit Message
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("contactForm").addEventListener("submit", (e) => {
+        e.preventDefault();
+        const msg = document.getElementById("form-message");
+        msg.style.display = "block";
+        msg.textContent = "✅ Message Sent Successfully!";
+        msg.classList.add("show-message");
+        setTimeout(() => msg.classList.remove("show-message"), 1500);
+        e.target.reset();
+      });
+    });
+  </script>
+</body>
+</html>

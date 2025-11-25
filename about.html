@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About | Rahul Irale</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet" />
+
+  <!-- AOS Animation Library -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+
+  <style>
+    body {
+      font-family: "Poppins", sans-serif;
+      background: #0e0e0e;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+
+    /* Navbar */
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background: rgba(0, 0, 0, 0.7);
+      padding: 15px 50px;
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: 700;
+      color: #fff;
+    }
+    .logo span {
+      color: #00d4ff;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      gap: 25px;
+    }
+
+    nav ul li a {
+      text-decoration: none;
+      color: #ccc;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+
+    nav ul li a:hover,
+    nav ul li a.active {
+      color: #00d4ff;
+    }
+
+    /* Floating background animation */
+    .floating-bg span {
+      position: absolute;
+      display: block;
+      width: 20px;
+      height: 20px;
+      background: rgba(0, 212, 255, 0.2);
+      animation: float 10s linear infinite;
+      border-radius: 50%;
+    }
+
+    @keyframes float {
+      0% {
+        transform: translateY(0);
+      }
+      100% {
+        transform: translateY(-100vh);
+      }
+    }
+
+    /* About Section */
+    .about-page {
+      text-align: center;
+      padding: 80px 10%;
+    }
+
+    .glow span {
+      color: #00d4ff;
+    }
+
+    .about-container {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      align-items: center;
+      margin-top: 40px;
+      gap: 50px;
+    }
+
+    .about-img img {
+      width: 260px;
+      height: 260px;
+      border-radius: 50%;
+      border: 4px solid #00d4ff;
+      transition: transform 0.3s;
+    }
+
+    .about-img img:hover {
+      transform: scale(1.05);
+    }
+
+    .about-text {
+      max-width: 600px;
+      text-align: left;
+      font-size: 1.1rem;
+      line-height: 1.8;
+    }
+
+    /* Skills Section */
+    .section-title {
+      margin-top: 70px;
+      font-size: 2rem;
+      font-weight: 600;
+    }
+    .section-title span {
+      color: #00d4ff;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+      gap: 30px;
+      margin-top: 40px;
+      justify-items: center;
+    }
+
+    .skill {
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.1);
+      border-radius: 12px;
+      padding: 25px 15px;
+      text-align: center;
+      transition: transform 0.3s, box-shadow 0.3s;
+    }
+
+    .skill:hover {
+      transform: scale(1.08);
+      box-shadow: 0 0 20px rgba(0, 212, 255, 0.4);
+    }
+
+    .skill img {
+      width: 60px;
+      height: 60px;
+      margin-bottom: 10px;
+      transition: transform 0.3s;
+    }
+
+    .skill:hover img {
+      transform: rotate(10deg) scale(1.1);
+    }
+
+    .skill span {
+      display: block;
+      margin-top: 5px;
+      font-weight: 600;
+    }
+
+    /* Footer */
+    footer {
+      text-align: center;
+      padding: 30px;
+      background: #111;
+      margin-top: 60px;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+    }
+
+    @media (max-width: 768px) {
+      .about-container {
+        flex-direction: column;
+        text-align: center;
+      }
+      .about-text {
+        text-align: center;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">Rahul<span>Irale</span></div>
+    <nav>
+      <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="about.html" class="active">About</a></li>
+        <li><a href="projects.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Floating Background -->
+  <div class="floating-bg">
+    <span></span><span></span><span></span><span></span><span></span>
+  </div>
+
+  <!-- About Section -->
+  <section class="about-page">
+    <h1 class="glow" data-aos="fade-up">About <span>Me</span></h1>
+
+    <div class="about-container">
+      <div class="about-img" data-aos="fade-right">
+        <img src="Rahul.jpg" alt="Akash Omase" />
+      </div>
+
+      <div class="about-text" data-aos="fade-left">
+        <p>
+          Hi! I'm <strong>Akash Omase</strong> — an MCA 1st-year student and aspiring <strong>Full Stack Developer</strong> passionate about building clean, modern, and efficient web applications.
+        </p>
+        <p>
+          I specialize in creating user-friendly digital experiences using <strong>HTML, CSS, JavaScript, React, Node.js, and MongoDB</strong>.  
+          My projects showcase both my technical expertise and my focus on design consistency and usability.
+        </p>
+        <p><strong>Education:</strong> MCA (Pursuing) • BCA Graduate</p>
+      </div>
+    </div>
+
+    <!-- Skills Section -->
+    <h2 class="section-title" data-aos="fade-up">My Core <span>Skills</span></h2>
+    <div class="skills-grid">
+      <div class="skill" data-aos="zoom-in">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" alt="HTML" />
+        <span>HTML5</span>
+      </div>
+      <div class="skill" data-aos="zoom-in" data-aos-delay="100">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" alt="CSS" />
+        <span>CSS3</span>
+      </div>
+      <div class="skill" data-aos="zoom-in" data-aos-delay="200">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" alt="JavaScript" />
+        <span>JavaScript</span>
+      </div>
+      <div class="skill" data-aos="zoom-in" data-aos-delay="300">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg" alt="React" />
+        <span>React.js</span>
+      </div>
+      <div class="skill" data-aos="zoom-in" data-aos-delay="400">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" alt="Node.js" />
+        <span>Node.js</span>
+      </div>
+      <div class="skill" data-aos="zoom-in" data-aos-delay="500">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" alt="MongoDB" />
+        <span>MongoDB</span>
+      </div>
+      <div class="skill" data-aos="zoom-in" data-aos-delay="600">
+        <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" alt="GitHub" />
+        <span>Git & GitHub</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>© 2025 Akash Omase. All Rights Reserved.</p>
+  </footer>
+
+  <!-- AOS Script -->
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      once: true
+    });
+  </script>
+
+  <!-- Floating Background Animation -->
+  <script>
+    document.querySelectorAll(".floating-bg span").forEach((span, index) => {
+      span.style.animationDelay = `${index * 0.8}s`;
+      span.style.left = `${Math.random() * 100}%`;
+      span.style.top = `${Math.random() * 100}%`;
+    });
+  </script>
+</body>
+</html>
